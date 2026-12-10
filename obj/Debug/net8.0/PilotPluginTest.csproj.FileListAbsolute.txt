@@ -1,0 +1,16 @@
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\bin\Debug\net8.0\PilotPluginTest.exe
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\bin\Debug\net8.0\PilotPluginTest.deps.json
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\bin\Debug\net8.0\PilotPluginTest.runtimeconfig.json
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\bin\Debug\net8.0\PilotPluginTest.runtimeconfig.dev.json
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\bin\Debug\net8.0\PilotPluginTest.dll
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\bin\Debug\net8.0\PilotPluginTest.pdb
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\obj\Debug\net8.0\PilotPluginTest.GeneratedMSBuildEditorConfig.editorconfig
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\obj\Debug\net8.0\PilotPluginTest.AssemblyInfoInputs.cache
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\obj\Debug\net8.0\PilotPluginTest.AssemblyInfo.cs
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\obj\Debug\net8.0\PilotPluginTest.csproj.CoreCompileInputs.cache
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\obj\Debug\net8.0\PilotPluginTest.dll
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\obj\Debug\net8.0\refint\PilotPluginTest.dll
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\obj\Debug\net8.0\PilotPluginTest.pdb
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\obj\Debug\net8.0\PilotPluginTest.genruntimeconfig.cache
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\obj\Debug\net8.0\ref\PilotPluginTest.dll
+G:\Вика для работы\PilotPluginTest\PilotPluginTest\obj\Debug\net8.0\PilotPlu.B9376FBA.Up2Date
